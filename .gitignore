@@ -1,0 +1,20 @@
+# Build output
+build/
+plugin/build/
+
+# Dependencies
+node_modules/
+
+# macOS
+.DS_Store
+
+# Xcode / CocoaPods
+xcuserdata/
+*.xcuserstate
+Pods/
+
+# Expo
+.expo/
+
+# TypeScript incremental build state
+*.tsbuildinfo

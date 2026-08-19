@@ -1,0 +1,68 @@
+{
+  "name": "expo-kickstart-exchange",
+  "version": "0.1.0",
+  "description": "Kickstart Exchange banner adverts for Expo apps - an Expo module wrapping KickstartSDK's SwiftUI advert view, plus a config plugin for the iOS deployment target.",
+  "main": "build/index.js",
+  "types": "build/index.d.ts",
+  "sideEffects": false,
+  "scripts": {
+    "build": "expo-module build",
+    "build:plugin": "expo-module build plugin",
+    "clean": "expo-module clean",
+    "lint": "expo-module lint",
+    "typecheck": "expo-module typecheck",
+    "prepare": "npm run build && npm run build:plugin",
+    "prepublishOnly": "expo-module clean",
+    "expo-module": "expo-module"
+  },
+  "keywords": [
+    "react-native",
+    "expo",
+    "expo-module",
+    "config-plugin",
+    "kickstart",
+    "kickstart-exchange",
+    "ads",
+    "cross-promotion",
+    "ios",
+    "swiftui"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/paulbremer/expo-kickstart-exchange.git"
+  },
+  "bugs": {
+    "url": "https://github.com/paulbremer/expo-kickstart-exchange/issues"
+  },
+  "author": "Paul Bremer",
+  "license": "MIT",
+  "homepage": "https://github.com/paulbremer/expo-kickstart-exchange#readme",
+  "files": [
+    "build",
+    "plugin/build",
+    "src",
+    "plugin/src",
+    "app.plugin.js",
+    "ios",
+    "expo-module.config.json",
+    "tsconfig.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "peerDependencies": {
+    "expo": ">=54.0.0",
+    "react": "*",
+    "react-native": "*"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "@types/node": "^24.13.3",
+    "@types/react": "~19.2.10",
+    "expo": "^55.0.29",
+    "expo-module-scripts": "^56.0.3",
+    "react": "^19.2.0",
+    "react-native": "^0.83.6"
+  }
+}
